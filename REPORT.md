@@ -114,9 +114,9 @@ python3 main.py --help
 
 
 # Режим process со всеми фильтрами и подробным выводом
-красивый
-python3 main.py -i data/input.json -o data/output.json --mode process --category electronics --discount 10 --tax 0.2 -v
 не красивый
+python3 main.py -i data/input.json -o data/output.json --mode process --category electronics --discount 10 --tax 0.2 -v
+красивый
 python3 main.py -i data/input.json -o data/output.json --mode process --category electronics --discount 10 --tax 0.2 
 
 # Режим analyze (корзина с историей операций)
