@@ -1,4 +1,9 @@
+import sys
 import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
 from shopcli.factories import create_category_filter, create_discount_applier
 from shopcli.pipeline import CheckoutPipeline
 
